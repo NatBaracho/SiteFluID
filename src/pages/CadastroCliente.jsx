@@ -48,6 +48,8 @@ function CadastroCliente() {
     alert(`Cliente ${formData.nome} cadastrado com sucesso!`);
   };
 
+
+
   return (
     <div className="dashboard-wrapper">
       {/* Sidebar corporativa */}
