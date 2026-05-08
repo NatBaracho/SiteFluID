@@ -107,6 +107,7 @@ function CadastroCliente() {
                   <option value="">Selecione</option>
                   <option value="M">Masculino</option>
                   <option value="F">Feminino</option>
+
                 </select>
               </div>
             </fieldset>
@@ -158,6 +159,7 @@ function CadastroCliente() {
                   <option value="solteiro">Solteiro</option>
                   <option value="casado">Casado</option>
                   <option value="divorciado">Divorciado</option>
+                  <option value="outro">Outro</option>
                 </select>
               </div>
               <div className="input-block">
