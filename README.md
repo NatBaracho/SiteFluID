@@ -1,71 +1,38 @@
-# Getting Started with Create React App
+# 🛢️ SiteFluID — Protótipo de telas do FluxID
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Protótipo em **React** de telas do [FluxID](https://fluxid.tec.br), a plataforma de rastreabilidade de cilindros de gás.
 
-## Available Scripts
+> **É um protótipo:** usa dados de exemplo, não tem servidor nem banco de dados, e o login é só demonstrativo.
 
-In the project directory, you can run:
+## 📌 Telas
 
-### `npm start`
+| Tela | O que mostra |
+|---|---|
+| Login | Entrada demonstrativa |
+| Dashboard | Mapa do Ceará com cilindros de exemplo e eventos simulados |
+| Cadastro de cliente | Formulário com os dados do cliente |
+| Cadastro de cilindro | Formulário com os dados do cilindro |
+| Almoxarifado | Formulário e tabela de cilindros |
+| Vendas e aluguel | Formulário de registro da operação |
+| Relatórios | Ainda em construção |
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠️ Tecnologias
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+React 19 · React Router 7 · Leaflet com OpenStreetMap · CSS
 
-### `npm test`
+## ▶️ Como executar
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+É preciso ter o Node.js instalado.
 
-### `npm run build`
+```bash
+git clone https://github.com/NatBaracho/SiteFluID.git
+cd SiteFluID
+npm install
+npm start
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+O endereço é http://localhost:3000.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 👤 Autor
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# SiteFluID
+**Natã Baracho** · [LinkedIn](https://www.linkedin.com/in/nat%C3%A3-baracho-7a997934a) · [GitHub](https://github.com/NatBaracho)
